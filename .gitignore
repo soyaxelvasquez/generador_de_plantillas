@@ -10,3 +10,9 @@ release/
 docs/
 .claude/.flow-state.json
 .claude/flow-warnings.txt
+__pycache__/
+node_modules/
+.venv/
+venv/
+*.log
+*.db
